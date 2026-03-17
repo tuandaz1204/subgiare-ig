@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DAZ INSTAGRAM</title>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#07252d;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* particles */
+
+#particles{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* header */
+
+.header{
+padding-top:60px;
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+letter-spacing:2px;
+color:#fff;
+}
+
+.sub{
+margin-top:10px;
+color:#d2d2d2;
+}
+
+/* social */
+
+.social{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.social a{
+display:flex;
+align-items:center;
+gap:8px;
+background:#0e3a43;
+padding:10px 16px;
+border-radius:12px;
+border:2px solid #caa86d;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.social a:hover{
+transform:translateY(-3px);
+box-shadow:0 0 15px rgba(255,255,255,0.3);
+}
+
+.social img{
+width:22px;
+}
+
+/* intro box */
+
+.notice{
+width:90%;
+max-width:700px;
+margin:40px auto;
+background:#3b3b3b;
+border-radius:20px;
+padding:30px;
+border:2px solid #caa86d;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.notice h3{
+color:#ffd27f;
+margin-bottom:15px;
+}
+
+/* section */
+
+.section{
+margin-top:50px;
+}
+
+.section h2{
+margin-bottom:25px;
+}
+
+/* packages */
+
+.packages{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+/* card */
+
+.card{
+width:220px;
+background:#0e3a43;
+padding:25px;
+border-radius:18px;
+border:2px solid #caa86d;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 25px rgba(255,255,255,0.2);
+}
+
+.card h3{
+margin:0;
+}
+
+.price{
+margin:10px 0;
+font-size:20px;
+color:#ffd27f;
+}
+
+/* button */
+
+button{
+background:#caa86d;
+border:none;
+padding:10px 18px;
+border-radius:8px;
+cursor:pointer;
+color:#07252d;
+font-weight:bold;
+}
+
+button:hover{
+opacity:0.8;
+}
+
+/* popup */
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+}
+
+.popup-box{
+background:#0e3a43;
+padding:30px;
+border-radius:15px;
+width:320px;
+border:2px solid #caa86d;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:8px;
+border:none;
+}
+
+/* qr */
+
+.qr img{
+width:200px;
+margin-top:10px;
+border-radius:10px;
+}
+
+/* intro slide */
+
+#introSlide{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.introBox{
+background:#0e3a43;
+padding:40px;
+border-radius:20px;
+width:320px;
+border:2px solid #caa86d;
+}
+
+.closeBtn{
+position:absolute;
+top:25px;
+right:35px;
+font-size:26px;
+cursor:pointer;
+}
+
+@media(max-width:600px){
+
+.card{width:90%}
+.logo{font-size:32px}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<!-- INTRO SLIDE -->
+
+<div id="introSlide">
+
+<div class="introBox">
+
+<div class="closeBtn" onclick="closeIntro()">✖</div>
+
+<h2>CHÀO MỪNG</h2>
+
+<p>🔥 Dịch vụ tăng tim và follow Instagram</p>
+
+<p>
+Cách sử dụng
+<br><br>
+1️⃣ Chọn gói<br>
+2️⃣ Dán link Instagram<br>
+3️⃣ Chuyển khoản<br>
+4️⃣ Hệ thống chạy đơn
+</p>
+
+</div>
+
+</div>
+
+<!-- HEADER -->
+
+<div class="header">
+
+<div class="logo">DAZ INSTAGRAM</div>
+
+<div class="sub">
+Hệ thống tăng tim ❤️ và follow 👥 Instagram
+</div>
+
+<!-- DISCORD SUPPORT -->
+
+<div class="social">
+
+<a href="https://discord.com" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png">
+Discord: tuandaz_
+</a>
+
+</div>
+
+</div>
+
+<!-- NOTICE -->
+
+<div class="notice">
+
+<h3>⚠️ LƯU Ý</h3>
+
+<p>- Kiểm tra đúng link trước khi đặt.</p>
+<p>- Sai link sẽ không hoàn tiền.</p>
+<p>- Không buff nội dung vi phạm pháp luật, đồi trụy.</p>
+<p>- Cam kết không bị khóa tài khoản.</p>
+<p>- Lượt tim, follow đôi lúc sẽ bị tụt nhẹ.</p>
+
+</div>
+
+<!-- TIM -->
+
+<div class="section">
+
+<h2>Dịch vụ tăng Tim</h2>
+
+<div class="packages">
+
+<div class="card">
+<h3>50 Tim</h3>
+<div class="price">6.000đ</div>
+<button onclick="openOrder('50 Tim',6000)">Đặt đơn</button>
+</div>
+
+<div class="card">
+<h3>100 Tim</h3>
+<div class="price">10.000đ</div>
+<button onclick="openOrder('100 Tim',10000)">Đặt đơn</button>
+</div>
+
+<div class="card">
+<h3>200 Tim</h3>
+<div class="price">19.000đ</div>
+<button onclick="openOrder('200 Tim',19000)">Đặt đơn</button>
+</div>
+
+<div class="card">
+<h3>500 Tim</h3>
+<div class="price">48.000đ</div>
+<button onclick="openOrder('500 Tim',48000)">Đặt đơn</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- FOLLOW -->
+
+<div class="section">
+
+<h2>Dịch vụ tăng Follow</h2>
+
+<div class="packages">
+
+<div class="card">
+<h3>100 Follow</h3>
+<div class="price">11.000đ</div>
+<button onclick="openOrder('100 Follow',11000)">Đặt đơn</button>
+</div>
+
+<div class="card">
+<h3>200 Follow</h3>
+<div class="price">21.000đ</div>
+<button onclick="openOrder('200 Follow',21000)">Đặt đơn</button>
+</div>
+
+<div class="card">
+<h3>500 Follow</h3>
+<div class="price">49.000đ</div>
+<button onclick="openOrder('500 Follow',49000)">Đặt đơn</button>
+</div>
+
+<div class="card">
+<h3>1000 Follow</h3>
+<div class="price">95.000đ</div>
+<button onclick="openOrder('1000 Follow',95000)">Đặt đơn</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+<div class="popup-box">
+
+<h3>Đặt đơn</h3>
+
+<form action="https://formsubmit.co/ldtuandat1204@gmail.com" method="POST">
+
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_subject" value="Đơn mới từ DAZ INSTAGRAM">
+
+<input id="package" name="package" readonly>
+
+<input name="instagram" placeholder="Link Instagram" required>
+
+<input name="email" placeholder="Email của bạn">
+
+<button type="submit">Gửi đơn</button>
+
+</form>
+
+<div class="qr">
+
+<h3>Thanh toán</h3>
+
+<img id="qr">
+
+<p id="note"></p>
+
+</div>
+
+<br>
+
+<button onclick="closePopup()">Đóng</button>
+
+</div>
+
+</div>
+
+<script>
+
+tsParticles.load("particles",{
+particles:{
+number:{value:80},
+color:{value:"#caa86d"},
+size:{value:3},
+move:{speed:1.2},
+links:{enable:true,color:"#caa86d"}
+}
+})
+
+function openOrder(pack,price){
+
+document.getElementById("popup").style.display="flex"
+
+document.getElementById("package").value=pack
+
+var note="DAZIG_"+pack.replace(" ","")
+
+document.getElementById("note").innerText="Nội dung CK: "+note
+
+var qr="https://api.vietqr.io/image/TPBANK-12180999999-compact.png?amount="+price+"&addInfo="+note
+
+document.getElementById("qr").src=qr
+
+}
+
+function closePopup(){
+document.getElementById("popup").style.display="none"
+}
+
+function closeIntro(){
+document.getElementById("introSlide").style.display="none"
+}
+
+</script>
+
+</body>
+</html>
